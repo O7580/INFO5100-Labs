@@ -9,7 +9,7 @@ Weekly Java Swing labs from INFO5100 at Northeastern University (Fall 2024), bui
 | [`Lab_2`](Lab_2) | Lab 2 — Managing multiple items |
 | [`Lab_3`](Lab_3) | Lab 3 — Bank account manager (create, view, update accounts) |
 | [`Lab_4`](Lab_4) | Lab 4 — Multi-party relationships |
-| [`Info5100-University-Example`](Info5100-University-Example) | University model used for Lab 5 and Assignment 3 |
+| [`Info5100-University-Example`](Info5100-University-Example) | University model example code from the course |
 | [`Lab_6_Skeleton`](Lab_6_Skeleton) | Lab 6 — Order processing |
 | [`lab_8`](lab_8) | Lab 8 — Social media data analysis |
 
